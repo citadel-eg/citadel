@@ -1,0 +1,9 @@
+{
+  "latestVersion": "1.0.0",
+  "buildNumber": 1,
+  "apkUrl": "https://citadel-solution.vercel.app/fel-qahwa/downloads/fel-qahwa-latest.apk?v=1",
+  "landingUrl": "https://citadel-solution.vercel.app/fel-qahwa",
+  "notesAr": "الإصدار الأول من ف القهوة • مافيا القهوة أوفلاين على موبايل واحد!",
+  "notesEn": "First release of Fel Qahwa • Offline single-phone Café Mafia!",
+  "forceUpdate": false
+}

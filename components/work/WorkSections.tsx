@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef } from "react";
+import Link from "next/link";
 import { gsap, useGSAP } from "@/lib/gsap";
 import { motion } from "@/lib/motion";
 import { CaseStudy } from "@/components/CaseStudy";
@@ -132,6 +133,106 @@ export function WorkProjectGallery({
 }
 
 // ==========================================
+// 02.5 / IN-HOUSE PRODUCT — FEL QAHWA GAME
+// ==========================================
+export function WorkFelQahwaShowcase() {
+  return (
+    <section className="relative w-full py-16 md:py-24 px-6 sm:px-10 md:px-20 border-b border-white/10">
+      <div className="space-y-10">
+        <div className="flex items-center gap-4">
+          <span className="text-xs sm:text-[13px] font-semibold tracking-[3px] uppercase text-brand font-mono">
+            03
+          </span>
+          <span className="w-10 h-px bg-white/30" />
+          <span className="text-xs sm:text-[13px] font-semibold tracking-[3px] uppercase text-white/80">
+            CITADEL STUDIO / IN-HOUSE MOBILE GAME
+          </span>
+        </div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center border border-white/15 rounded-2xl p-6 sm:p-10 bg-gradient-to-br from-[#0e161a] via-[#0a1014] to-[#05070a] hover:border-brand/50 transition-colors duration-300">
+          <div className="lg:col-span-7 space-y-6">
+            <div className="flex flex-wrap items-center gap-3">
+              <span className="px-3 py-1 rounded-full text-xs font-mono uppercase tracking-wider bg-[#11534e] text-[#ffce43] border border-[#ffce43]/30">
+                Android APK • Live
+              </span>
+              <span className="px-3 py-1 rounded-full text-xs font-mono uppercase tracking-wider bg-white/5 text-white/75 border border-white/15">
+                Flutter &amp; Pure Dart Engine
+              </span>
+              <span className="px-3 py-1 rounded-full text-xs font-mono uppercase tracking-wider bg-white/5 text-white/75 border border-white/15">
+                100% Offline • 5–10 Players
+              </span>
+            </div>
+
+            <div className="space-y-3">
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight uppercase leading-[1.1]">
+                FEL QAHWA — CAFÉ MAFIA
+              </h2>
+              <p className="text-base sm:text-lg text-white/70 leading-relaxed max-w-2xl">
+                Built in-house by Citadel: a single-phone pass-and-play Egyptian
+                café Mafia game designed for real hangouts. Features a
+                deterministic Pure Dart state engine verified across 1,000+
+                simulated matches, 14 animated characters, built-in Arabic
+                narrator voice, 3D card reveals, and cinematic endings.
+              </p>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-4 pt-2">
+              <Link
+                href="/fel-qahwa"
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#ffce43] text-[#1a102c] font-bold text-sm sm:text-base hover:bg-[#ffd96b] transition-transform active:translate-y-0.5"
+              >
+                <span>Explore Fel Qahwa</span>
+                <span aria-hidden="true">→</span>
+              </Link>
+              <a
+                href="/fel-qahwa/downloads/fel-qahwa-latest.apk"
+                download="Fel-Qahwa.apk"
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl border border-white/25 text-white font-semibold text-sm sm:text-base hover:border-brand hover:text-brand transition-colors"
+              >
+                <span>Download APK</span>
+              </a>
+            </div>
+          </div>
+
+          <div className="lg:col-span-5">
+            <Link
+              href="/fel-qahwa"
+              className="group block rounded-2xl border-2 border-[#1a102c] p-6 bg-[#11534e] shadow-[0_12px_40px_rgba(17,83,78,0.35)] transition-transform duration-300 group-hover:-translate-y-1"
+            >
+              <div className="flex justify-center mb-4">
+                <img
+                  src="/fel-qahwa/branding/logo.svg"
+                  alt="ف القهوة"
+                  className="h-14 w-auto"
+                />
+              </div>
+              <div className="flex items-center justify-center gap-3 py-2">
+                <img
+                  src="/fel-qahwa/static/shai.png"
+                  alt="Tea Character"
+                  className="w-32 sm:w-36 h-32 sm:h-36 object-contain transition-transform duration-300 group-hover:-translate-y-1"
+                />
+                <span className="px-3 py-1 rounded-full bg-[#1a102c] text-[#ffce43] font-bold text-xs tracking-wider">
+                  VS
+                </span>
+                <img
+                  src="/fel-qahwa/gifs/mafia_kanaka.gif"
+                  alt="Mafia Kanaka"
+                  className="w-32 sm:w-36 h-32 sm:h-36 object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <p className="text-center text-xs sm:text-sm text-[#fff2d7]/90 font-medium mt-3">
+                One phone. The whole squad plays.
+              </p>
+            </Link>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+// ==========================================
 // 03 / CONNECTED AREAS OF WORK
 // ==========================================
 export function WorkConnectedAreas() {
@@ -220,7 +321,7 @@ export function WorkConnectedAreas() {
         <div className="space-y-4">
           <div data-animate="caw-marker" className="flex items-center gap-4">
             <span className="text-xs sm:text-[13px] font-semibold tracking-[3px] uppercase text-brand font-mono">
-              03
+              04
             </span>
             <span className="w-10 h-px bg-white/30" />
             <span className="text-xs sm:text-[13px] font-semibold tracking-[3px] uppercase text-white/80">

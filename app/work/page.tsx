@@ -3,6 +3,7 @@ import { Header } from "@/components/Header";
 import { FooterCTA } from "@/components/FooterCTA";
 import {
   WorkProjectGallery,
+  WorkFelQahwaShowcase,
   WorkConnectedAreas,
 } from "@/components/work/WorkSections";
 
@@ -40,7 +41,10 @@ export default async function WorkPage() {
         {/* 02 / Project Gallery */}
         <WorkProjectGallery projects={caseStudyProjects} />
 
-        {/* 03 / Connected Areas of Work */}
+        {/* 03 / In-House Game: Fel Qahwa */}
+        <WorkFelQahwaShowcase />
+
+        {/* 04 / Connected Areas of Work */}
         <WorkConnectedAreas />
       </main>
 
